@@ -12,7 +12,6 @@ This is the source code for my personal journal, built with [Eleventy](https://w
 
 - **Everyday** — Things seen, heard, and almost missed.
 - **Writings** — Thoughts that need a little more room.
-- **Fragments** — Lists, stray lines, and the beautifully unfinished.
 - **Space** — Cosmos, night skies, and looking upward.
 - **Automotive** — Machines in motion, cars, planes, and all things mechanical.
 
